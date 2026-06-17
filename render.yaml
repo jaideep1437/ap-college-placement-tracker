@@ -1,0 +1,15 @@
+# render.yaml — Deploy backend to Render.com (free tier)
+services:
+  - type: web
+    name: college-placement-api
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: MONGO_URI
+        sync: false          # Set this manually in Render dashboard
+      - key: FRONTEND_URL
+        sync: false          # Set to your Vercel frontend URL

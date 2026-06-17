@@ -1,0 +1,38 @@
+.college-detail { padding: 2rem 0 4rem; }
+.back-link { display: inline-block; font-size: 14px; color: var(--text-muted); margin-bottom: 1.25rem; }
+.back-link:hover { color: var(--primary); text-decoration: none; }
+.detail-header { margin-bottom: 1.25rem; }
+.detail-header-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; gap: 1rem; }
+.detail-name { font-size: 1.5rem; margin-bottom: 4px; }
+.detail-meta { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; }
+.detail-website { font-size: 13px; color: var(--primary); }
+.detail-rate-badge { text-align: center; background: #D1FAE5; border-radius: var(--radius); padding: 12px 20px; min-width: 80px; }
+.rate-num { display: block; font-size: 2rem; font-weight: 700; color: #065F46; }
+.rate-lbl { font-size: 12px; color: #065F46; }
+.detail-summary { font-size: 14px; color: var(--text-muted); margin-bottom: 1.25rem; }
+.detail-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.dstat { background: var(--bg); border-radius: var(--radius); padding: 12px; }
+.dstat-lbl { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+.dstat-val { font-size: 1.15rem; font-weight: 700; }
+.dstat-val.primary { color: var(--primary); }
+.tabs { display: flex; gap: 4px; margin-bottom: 1.25rem; border-bottom: 1.5px solid var(--border); padding-bottom: 0; }
+.tab {
+  padding: 8px 18px; border-radius: var(--radius) var(--radius) 0 0; font-size: 14px; font-weight: 500;
+  background: transparent; color: var(--text-muted); border: none; cursor: pointer;
+  border-bottom: 2px solid transparent; margin-bottom: -1.5px; transition: all 0.15s;
+}
+.tab:hover { color: var(--primary); }
+.tab.active { color: var(--primary); border-bottom-color: var(--primary); background: var(--primary-light); }
+.year-table-wrap { overflow-x: auto; }
+.year-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.year-table th { text-align: left; padding: 8px 12px; font-size: 11px; font-weight: 600; color: var(--text-muted); border-bottom: 1.5px solid var(--border); white-space: nowrap; }
+.year-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.year-table tr:last-child td { border-bottom: none; }
+.year-table tr:hover td { background: var(--bg); }
+.rate-bar-wrap { display: flex; align-items: center; gap: 8px; }
+.rate-bar { height: 8px; background: var(--primary); border-radius: 4px; max-width: 80px; transition: width 0.3s; }
+.companies-cell { font-size: 12px; color: var(--text-muted); }
+.insight-box { margin-top: 1.25rem; background: #ECFDF5; border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 12px 16px; font-size: 14px; color: #065F46; }
+.charts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 1rem; }
+.recruiters-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+.recruiter-item { padding: 8px 16px; background: var(--primary-light); color: var(--primary); border-radius: 8px; font-size: 14px; font-weight: 500; }

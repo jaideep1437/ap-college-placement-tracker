@@ -1,0 +1,32 @@
+.college-card-link { text-decoration: none; color: inherit; display: block; }
+.college-card-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.15s, transform 0.15s, border-color 0.15s;
+}
+.college-card-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+.college-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 10px;
+}
+.college-card-name { font-size: 15px; font-weight: 600; margin-bottom: 3px; }
+.college-card-loc { font-size: 12px; color: var(--text-muted); }
+.college-card-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.cc-stat { display: flex; flex-direction: column; gap: 2px; }
+.cc-stat-label { font-size: 11px; color: var(--text-muted); }
+.cc-stat-value { font-size: 14px; font-weight: 600; color: var(--text); }
+.badge-red { background: #FEE2E2; color: var(--danger); }
